@@ -3,6 +3,6 @@
     @forelse ($products as $product)
     <li>{{$product->name}} - ${{$product->price}}</li>
     @empty
-    <li>No hay productos.</li>
+    <li>No hay productos disponibles.</li>
     @endforelse
 </ul>
